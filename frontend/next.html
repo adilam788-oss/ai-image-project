@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Result Page</title>
+</head>
+
+<body>
+
+  <h2>AI Result</h2>
+
+  <p id="output"></p>
+
+  <script>
+    // get URL parameters
+    const params = new URLSearchParams(window.location.search);
+    const result = params.get("result");
+
+    // show result
+    document.getElementById("output").innerText = result;
+  </script>
+
+</body>
+
+</html>
